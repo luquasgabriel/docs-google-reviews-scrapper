@@ -1,0 +1,3 @@
+# Reflexão Docs as Code
+
+Usar Docs as Code facilita bastante a organização da documentação, pois cada alteração fica registrada no Git e pode ser acompanhada ao longo do tempo. Também é mais fácil trabalhar em equipe e publicar o conteúdo automaticamente. Em comparação com um editor de texto ou uma wiki, essa abordagem oferece mais controle sobre as versões e combina melhor com o desenvolvimento do sistema. Por outro lado, é necessário aprender algumas ferramentas, como Git, Markdown e Docusaurus. A configuração inicial também pode dar mais trabalho, principalmente quando aparecem problemas no build ou na publicação.
