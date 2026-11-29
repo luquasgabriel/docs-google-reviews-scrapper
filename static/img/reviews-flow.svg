@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" role="img" aria-labelledby="title desc">
+  <title id="title">Coleta de avaliações do Google Maps</title>
+  <desc id="desc">Uma URL de estabelecimento é processada e armazenada como avaliações estruturadas.</desc>
+  <rect width="720" height="220" rx="24" fill="#101a32"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="34" y="66" width="180" height="88" rx="16" fill="#1d315b" stroke="#8eafff" stroke-width="2"/>
+    <text x="124" y="103" fill="#fff" font-size="18" font-weight="700">Google Maps</text>
+    <text x="124" y="130" fill="#c9d7ff" font-size="14">URL do local</text>
+    <path d="M230 110h82m-12-12 12 12-12 12" fill="none" stroke="#8eafff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="324" y="66" width="180" height="88" rx="16" fill="#1d315b" stroke="#8eafff" stroke-width="2"/>
+    <text x="414" y="103" fill="#fff" font-size="18" font-weight="700">Coleta</text>
+    <text x="414" y="130" fill="#c9d7ff" font-size="14">Avaliações em paralelo</text>
+    <path d="M520 110h70m-12-12 12 12-12 12" fill="none" stroke="#8eafff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="602" y="66" width="90" height="88" rx="16" fill="#263f72" stroke="#8eafff" stroke-width="2"/>
+    <text x="647" y="104" fill="#fff" font-size="16" font-weight="700">JSON</text>
+    <text x="647" y="130" fill="#c9d7ff" font-size="13">ou SQL</text>
+  </g>
+</svg>

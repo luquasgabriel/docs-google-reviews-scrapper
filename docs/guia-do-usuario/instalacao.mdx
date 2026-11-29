@@ -1,0 +1,41 @@
+---
+sidebar_position: 1
+title: Instalação
+description: Prepare o ambiente Python para usar o Google Reviews Scraper.
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+# Instalação
+
+O projeto requer Python. Baixe ou clone o repositório e escolha a pasta da implementação (`json_version` ou `postgres_version`). Os comandos abaixo criam um ambiente virtual e instalam as dependências daquela versão.
+
+<Tabs groupId="sistema-operacional">
+  <TabItem value="windows" label="Windows" default>
+
+```powershell title="Preparar a versão JSON"
+cd json_version
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
+
+  </TabItem>
+  <TabItem value="linux-macos" label="Linux / macOS">
+
+```bash title="Preparar a versão JSON"
+cd json_version
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+  </TabItem>
+</Tabs>
+
+:::tip[Escolha uma versão]
+Para gravar arquivos por estabelecimento, use `json_version`. Para armazenar os dados em PostgreSQL, use `postgres_version`; consulte também [configurar o PostgreSQL](./primeiros-passos.md#versao-postgresql).
+:::
+
+Repita os comandos a partir da pasta `postgres_version` se essa for a implementação escolhida. Cada pasta possui seu próprio `requirements.txt`.
