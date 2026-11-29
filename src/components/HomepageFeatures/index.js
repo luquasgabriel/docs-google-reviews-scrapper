@@ -4,32 +4,32 @@ import styles from './styles.module.css';
 
 const FeatureList = [
   {
-    title: 'Easy to Use',
+    title: 'Coleta automatizada',
     Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
     description: (
       <>
-        Docusaurus was designed from the ground up to be easily installed and
-        used to get your website up and running quickly.
+        Cole URLs de estabelecimentos do Google Maps e deixe a ferramenta
+        coletar as avaliações em paralelo.
       </>
     ),
   },
   {
-    title: 'Focus on What Matters',
+    title: 'Armazenamento flexível',
     Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
     description: (
       <>
-        Docusaurus lets you focus on your docs, and we&apos;ll do the chores. Go
-        ahead and move your docs into the <code>docs</code> directory.
+        Escolha entre salvar cada estabelecimento em um arquivo JSON ou
+        persistir os dados em um banco PostgreSQL.
       </>
     ),
   },
   {
-    title: 'Powered by React',
+    title: 'Dados das avaliações',
     Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
     description: (
       <>
-        Extend or customize your website layout by reusing React. Docusaurus can
-        be extended while reusing the same header and footer.
+        Reúna nome do avaliador, nota, texto da avaliação e outras informações
+        disponíveis na página do estabelecimento.
       </>
     ),
   },
