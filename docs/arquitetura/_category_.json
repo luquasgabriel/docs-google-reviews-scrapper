@@ -3,6 +3,6 @@
   "position": 3,
   "link": {
     "type": "generated-index",
-    "description": "Entenda o fluxo de coleta e as opções de armazenamento."
+    "description": "Veja como os módulos coletam, processam e armazenam avaliações nas duas implementações."
   }
 }

@@ -14,7 +14,8 @@ O projeto oferece duas implementações: uma salva os resultados em arquivos JSO
 ## Para quem é esta documentação
 
 - **Quem vai executar a ferramenta:** comece pelo [guia de instalação](./guia-do-usuario/instalacao.mdx) e siga para os [primeiros passos](./guia-do-usuario/primeiros-passos.md).
-- **Quem quer entender as versões e os dados:** consulte a [visão da arquitetura](./arquitetura/visao-geral.md) e o [modelo de dados](./arquitetura/modelo-de-dados.md).
+- **Quem quer preparar uma coleta:** confira como fornecer [URLs](./guia-do-usuario/entrada-de-urls.md), salvar em [JSON](./guia-do-usuario/resultado-json.md) ou configurar o [PostgreSQL](./guia-do-usuario/configurar-postgresql.md).
+- **Quem quer entender a implementação:** consulte o [fluxo de coleta](./arquitetura/fluxo-de-coleta.md), os [componentes](./arquitetura/componentes.md) e o [modelo de dados](./arquitetura/modelo-de-dados.md).
 
 :::warning[Uso responsável]
 Use a ferramenta de acordo com os termos e as políticas aplicáveis do Google Maps, respeitando a privacidade das pessoas avaliadoras e a legislação local.
