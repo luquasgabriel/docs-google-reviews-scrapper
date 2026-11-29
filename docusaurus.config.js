@@ -35,6 +35,7 @@ const config = {
 
   markdown: {mermaid: true},
   themes: ['@docusaurus/theme-mermaid'],
+  clientModules: ['./src/mermaid-d3-transition.js'],
 
   // Even if you don't use internationalization, you can use this field to set
   // useful metadata like html lang. For example, if your site is Chinese, you
